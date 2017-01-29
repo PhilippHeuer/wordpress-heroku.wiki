@@ -1,0 +1,74 @@
+## WordPress Plugins
+#### Method 1: from the Offical WordPress Plugin Directory
+
+Find your plugin in the official [wordpress plugin directory](https://wordpress.org/plugins/).
+Now select a plugin of your choice, you will be visit a page like "https://wordpress.org/plugins/akismet/".
+Now you can take the part "akisment" and search in the [WPackagist Repository](https://wpackagist.org/search).
+
+Now you need to select the matching plugin and note down the latest version.
+
+Now you need to add one row in the require section of the file composer.json. You need to run "composer update" after changing the composer.json.
+For more information about composer visit this [link](https://getcomposer.org/doc/00-intro.md).
+
+```
+```json
+"require": {
+	...
+	"wpackagist-plugin/akismet": "3.2"
+	...
+}
+```
+
+Now you need to designate the resource type. In the [composer.json](composer.json) in the section "extra/installer-paths" you can select between three types.
+
+ - web/app/mu-plugins/{$name}/ - must use plugins that can't be disabled.
+ - web/app/plugins/{$name}/ - regular plugins that need to be enabled in the admin interface.
+ - web/app/themes/{$name}/ - themes of your wordpress instance.
+
+There you would add akismet as a regular plugin, which could look like this:
+```json
+"web/app/plugins/{$name}/": [
+	"type:wordpress-plugin",
+	"wpackagist-plugin/akismet"
+],
+```
+
+Please never delete the first line "type:..." within those sections.
+
+#### Method 2: your custom plugins
+TODO
+
+## WordPress Themes
+#### Method 1: from the Offical WordPress Theme Directory
+
+Find your plugin in the official [wordpress theme directory](https://wordpress.org/themes/).
+Now select a theme of your choice, you will be visit a page like "https://wordpress.org/themes/nucleare/".
+Now you can take the part "nucleare" and search in the [WPackagist Repository](https://wpackagist.org/search).
+
+Now you need to select the matching plugin and note down the latest version.
+
+Now you need to add one row in the require section of the file composer.json. You need to run "composer update" after changing the composer.json.
+For more information about composer visit this [link](https://getcomposer.org/doc/00-intro.md).
+
+```json
+"require": {
+	...
+	"wpackagist-theme/nucleare": "1.4.7"
+	...
+}
+```
+
+Now you need to designate the resource type. In the [composer.json](composer.json) in the section "extra/installer-paths" you can select between three types.
+
+In this case you need to add your theme in the "web/app/themes/{$name}/" section. This would look like this:
+```json
+"web/app/themes/{$name}/": [
+	"type:wordpress-theme",
+	"wpackagist-theme/nucleare"
+],
+```
+
+Please never delete the first line "type:..." within those sections.
+
+#### Method 2: your custom themes
+TODO

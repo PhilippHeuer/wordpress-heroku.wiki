@@ -6,6 +6,9 @@ This project also uses a modern boilerplate for easy management of plugins. [Bed
 
 The heroku configuration in this project only uses free resources, but you can upgrade them after deployment.
 
-## Table of Contents
+## General
+- [Environment Installation](https://github.com/PhilippHeuer/wordpress-heroku/wiki/Environment-Installation)
+
+## WordPress
 - [Installing Plugins/Themes](https://github.com/PhilippHeuer/wordpress-heroku/wiki/WordPress---Plugins---Themes)
-- [Updating WordPress](https://github.com/PhilippHeuer/wordpress-heroku/wiki/WordPress---Update)
+- [Update WordPress](https://github.com/PhilippHeuer/wordpress-heroku/wiki/WordPress---Update)

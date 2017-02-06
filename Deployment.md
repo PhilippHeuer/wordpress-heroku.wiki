@@ -1,9 +1,5 @@
 ## Deployment - Manual
-#### Method 1: One-Click-Deployment (suggested for evaluation)
-
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
-
-#### Method 2: Deploy using Heroku CLI (suggested for customization)
+#### Deploy using Heroku CLI (suggested for customization)
 If you want to deploy it yourself, please make sure that your environment
 is installed and configured.
 Check out the wiki on [installing your development environment](https://github.com/PhilippHeuer/wordpress-heroku/wiki/Environment-Installation).
@@ -11,8 +7,8 @@ Check out the wiki on [installing your development environment](https://github.c
 --------
 
 ###### Creation
-If you want to deploy to Heroku, you are required to have a git repository.
-Therefore you need to clone the repository onto your local drive.
+If you want to deploy to Heroku, you are required to use git as version-control-system (VCS).
+Therefore you can clone this repository onto your local drive.
 ```bash
 $ git clone https://github.com/PhilippHeuer/wordpress-heroku.git
 ```

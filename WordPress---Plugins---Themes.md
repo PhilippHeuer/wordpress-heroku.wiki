@@ -1,4 +1,6 @@
 ## WordPress Plugins
+Please be aware that you need to use the custom deploy method, if you want to install plugins/themes.
+
 #### Method 1: from the Offical WordPress Plugin Directory
 
 Find your plugin in the official [wordpress plugin directory](https://wordpress.org/plugins/).
@@ -70,5 +72,15 @@ In this case you need to add your theme in the "web/app/themes/{$name}/" section
 
 Please never delete the first line "type:..." within those sections.
 
-#### Method 2: your custom themes
-TODO
+#### Method 2: Your custom themes
+If you have any private/custom themes, you may not want to push them to a public repository to add them.
+
+To install a theme copy it to the `/web/app/themes` directory in your local repository.
+
+Now you only need to commit the changes and push them to heroku to update your application. Run the following commands in your project directory:
+
+```bash
+git add web/app/themes/*
+git commit -m "Added custom theme"
+git push heroku master
+```

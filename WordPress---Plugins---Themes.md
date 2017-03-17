@@ -80,7 +80,7 @@ To install a theme copy it to the `/web/app/themes` directory in your local repo
 Now you only need to commit the changes and push them to heroku to update your application. Run the following commands in your project directory:
 
 ```bash
-git add web/app/themes/*
+git add --force web/app/themes/YOUR_THEME_DIRECTORY
 git commit -m "Added custom theme"
 git push heroku master
 ```

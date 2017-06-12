@@ -1,4 +1,34 @@
-## Deployment - Manual
+## Deployment - Local
+
+If you want to test your wordpress instance locally, then create a `.env` file in the directory root.
+
+You need to provide your own database in `CUSTOM_DB_URL`.
+
+```php
+# DB Connection
+CUSTOM_DB_URL=mysql://user:password@host:3306/databaseName
+
+# WP Settings 
+WP_ENV=development
+WP_HOME=http://localhost
+WP_SITEURL=${WP_HOME}/wp
+
+# Generate your keys here: https://roots.io/salts.html
+AUTH_KEY='generateme'
+SECURE_AUTH_KEY='generateme'
+LOGGED_IN_KEY='generateme'
+NONCE_KEY='generateme'
+AUTH_SALT='generateme'
+SECURE_AUTH_SALT='generateme'
+LOGGED_IN_SALT='generateme'
+NONCE_SALT='generateme'
+```
+
+Now you can start a local webserver using the WordPress CLI Tool.
+
+`php wp-cli.phar server --host=localhost --port=80`
+
+## Deployment - Heroku - Manual
 #### Deploy using Heroku CLI (suggested for customization)
 If you want to deploy it yourself, please make sure that your environment
 is installed and configured.

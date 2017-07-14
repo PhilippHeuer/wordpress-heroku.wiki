@@ -9,7 +9,7 @@ Now you can take the part "akisment" and search in the [WPackagist Repository](h
 
 Now you need to select the matching plugin and note down the latest version.
 
-Now you need to add one row in the require section of the file composer.json. You need to run "composer update" after changing the composer.json.
+Now you need to add one row in the require section of the file composer.json.
 For more information about composer visit this [link](https://getcomposer.org/doc/00-intro.md).
 
 ```
@@ -36,6 +36,17 @@ There you would add akismet as a regular plugin, which could look like this:
 ```
 
 Please never delete the first line "type:..." within those sections.
+
+To update your local dependencies and push your changes to heroku you need to run the following commands:
+
+```bash
+composer update
+git add composer.json
+git commit -m "Added a custom plugin"
+git push heroku master
+```
+
+If you only want to test it locally, you only need to run `composer update`.
 
 #### Method 2: your custom plugins
 TODO
@@ -80,7 +91,8 @@ To install a theme copy it to the `/web/app/themes` directory in your local repo
 Now you only need to commit the changes and push them to heroku to update your application. Run the following commands in your project directory:
 
 ```bash
+composer update
 git add --force web/app/themes/YOUR_THEME_DIRECTORY
-git commit -m "Added custom theme"
+git commit -m "Added a custom theme"
 git push heroku master
 ```

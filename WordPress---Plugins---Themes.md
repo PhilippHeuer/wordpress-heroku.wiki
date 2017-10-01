@@ -49,7 +49,18 @@ git push heroku master
 If you only want to test it locally, you only need to run `composer update`.
 
 #### Method 2: your custom plugins
-TODO
+If you have any private/custom plugins, you may not want to push them to a public repository to add them.
+
+To install a plugin copy it to the `/web/app/plugins` directory in your local repository.
+
+Now you only need to commit the changes and push them to heroku to update your application. Run the following commands in your project directory:
+
+```bash
+composer update
+git add --force web/app/plugins/YOUR_PLUGIN_DIRECTORY
+git commit -m "Added a custom plugin"
+git push heroku master
+```
 
 ## WordPress Themes
 #### Method 1: from the Offical WordPress Theme Directory

@@ -1,5 +1,10 @@
 ## Deployment - Local
 
+Before you begin make sure you have installed the project dependencies locally with the following command:
+```
+composer install
+```
+
 If you want to test your wordpress instance locally, then create a `.env` file in the directory root.
 
 You need to provide your own database in `CUSTOM_DB_URL`.

@@ -31,7 +31,7 @@ NONCE_SALT='generateme'
 
 Now you can start a local webserver using the WordPress CLI Tool.
 
-`php wp-cli.phar server --host=localhost --port=80`
+`php wp-cli.phar server --host=0.0.0.0 --port=80 --path=web`
 
 ## Deployment - Heroku - Manual
 #### Deploy using Heroku CLI (suggested for customization)
